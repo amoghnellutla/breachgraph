@@ -1,27 +1,27 @@
 {
   "binaries": {
     "trivy": {
-      "version": "0.75.0",
+      "version": "0.76.2",
       "files": {
         "linux-amd64": {
-          "url": "https://github.com/aquasecurity/trivy/releases/download/v0.75.0/trivy_0.75.0_Linux-64bit.tar.gz",
-          "sha256": "c6e65abddb348e25f10549df887045629cf28cc72453cd1c63acb717316b3f3f"
+          "url": "https://github.com/aquasecurity/trivy/releases/download/v0.76.2/trivy_0.76.2_Linux-64bit.tar.gz",
+          "sha256": "bc0fc726e017b8927a62b2d3531d7a84ee01769daf5c99ed866dced54089fdbf"
         },
         "linux-arm64": {
-          "url": "https://github.com/aquasecurity/trivy/releases/download/v0.75.0/trivy_0.75.0_Linux-ARM64.tar.gz",
-          "sha256": "a1ee9f6ffb7d112b64ff726a2a0717c21175c1114361391f4a132956751a13b3"
+          "url": "https://github.com/aquasecurity/trivy/releases/download/v0.76.2/trivy_0.76.2_Linux-ARM64.tar.gz",
+          "sha256": "ab9d51f86e6a5fb936f605faff6b593ac51bc378fff4d3e8b9d58358b9c367c3"
         },
         "darwin-amd64": {
-          "url": "https://github.com/aquasecurity/trivy/releases/download/v0.75.0/trivy_0.75.0_macOS-64bit.tar.gz",
-          "sha256": "291edaa9778acbe4693d067b5ad60ee11570e5ac68296e85595417528ca641e4"
+          "url": "https://github.com/aquasecurity/trivy/releases/download/v0.76.2/trivy_0.76.2_macOS-64bit.tar.gz",
+          "sha256": "e08bb9ea449ecf66c6bfb03cbb8697c503ff33d35fc585c9747e3eaeb7ed4c7b"
         },
         "darwin-arm64": {
-          "url": "https://github.com/aquasecurity/trivy/releases/download/v0.75.0/trivy_0.75.0_macOS-ARM64.tar.gz",
-          "sha256": "4a77108cccf8e55c8d6823e1e759939a622277e66cd0daa3c1fc621ed69e4568"
+          "url": "https://github.com/aquasecurity/trivy/releases/download/v0.76.2/trivy_0.76.2_macOS-ARM64.tar.gz",
+          "sha256": "ae7ea358326960406b703c77b2ac490190797d80b306b5b50c2a27221da0a5b8"
         },
         "windows-amd64": {
-          "url": "https://github.com/aquasecurity/trivy/releases/download/v0.75.0/trivy_0.75.0_windows-64bit.zip",
-          "sha256": "4e43bd71a30f51aee39525f60f2b47043af77eb8df8fe082aae4372b69c6660f"
+          "url": "https://github.com/aquasecurity/trivy/releases/download/v0.76.2/trivy_0.76.2_windows-64bit.zip",
+          "sha256": "691f737a7e5566a673c3a74dab9160552ec32101e953b659e5c77443d16dddb6"
         }
       }
     },
@@ -51,27 +51,27 @@
       }
     },
     "helm": {
-      "version": "4.3.0",
+      "version": "4.3.2",
       "files": {
         "linux-amd64": {
-          "url": "https://get.helm.sh/helm-v4.3.0-linux-amd64.tar.gz",
-          "sha256": "86584a54def73570558f66f5111cc53dfed56689637ae32c1201205d494f54fb"
+          "url": "https://get.helm.sh/helm-v4.3.2-linux-amd64.tar.gz",
+          "sha256": "d1c0278d46beab79582d7e50f5b3dc206944ba8e577cde618513fd07daa53983"
         },
         "linux-arm64": {
-          "url": "https://get.helm.sh/helm-v4.3.0-linux-arm64.tar.gz",
-          "sha256": "31c5794dd55c66a51e6b7d2e2ac7a114ae8b1de41ff1d9ba51748ac973b06a08"
+          "url": "https://get.helm.sh/helm-v4.3.2-linux-arm64.tar.gz",
+          "sha256": "df31cb61680ef728f82c770e5280dd565617bee6b039d37e85c677288be4bbb0"
         },
         "darwin-amd64": {
-          "url": "https://get.helm.sh/helm-v4.3.0-darwin-amd64.tar.gz",
-          "sha256": "347a784877e0e20eac865e8d1c36a80f6bb0861d6f29abd34defb6570ef95d92"
+          "url": "https://get.helm.sh/helm-v4.3.2-darwin-amd64.tar.gz",
+          "sha256": "9e0068e9ae18c441d27388190ee7f53ae65eba44bfe910b40bdac44c4b51fa71"
         },
         "darwin-arm64": {
-          "url": "https://get.helm.sh/helm-v4.3.0-darwin-arm64.tar.gz",
-          "sha256": "d3870437e1e95b67f8edbde964156c84a26503f560821d40c542441658934fba"
+          "url": "https://get.helm.sh/helm-v4.3.2-darwin-arm64.tar.gz",
+          "sha256": "6f3421de3a8cc2ac578c8cfb33b8edde290dde2871bc1bab12e24f2e5caeaa90"
         },
         "windows-amd64": {
-          "url": "https://get.helm.sh/helm-v4.3.0-windows-amd64.zip",
-          "sha256": "304ea163cce4d9ad14e189c01846c6a34de9cfdfe48536ae54b2e8ba7884e67c"
+          "url": "https://get.helm.sh/helm-v4.3.2-windows-amd64.zip",
+          "sha256": "77c5c782aaef1abbfafe75b88412d2b6df8e4a36d14522273397f0d02c6ecc29"
         }
       }
     },
